@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { ShoppingBag, ArrowLeft, Calendar, User, Phone, MapPin, CreditCard, ChevronDown, ChevronUp, PackageCheck, Sun, Moon } from 'lucide-react';
+import { ShoppingBag, ArrowLeft, Calendar, User, Phone,   MapPin, CreditCard, ChevronDown, ChevronUp, PackageCheck, Sun, Moon } from 'lucide-react';
 import Image from 'next/image';
 
 interface CartItem {
